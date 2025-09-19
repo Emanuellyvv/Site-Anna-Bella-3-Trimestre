@@ -1,0 +1,42 @@
+/*Container da página - comum a todos*/
+body {
+    background-image: url('/image/fundo.png');
+    font: 16px Arial, Helvetica, sans-serif;
+}
+
+#container {
+    width: 900px;
+}
+/*Menu da página - comum a todas*/
+#menu {
+    background: #c5c5b2;
+    padding: 18px;
+}
+a {
+    color: #4b566a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+/*Conteúdo da página*/
+#conteudo {
+    background: #e8e8d9;
+    padding: 10px;
+}
+h1 {
+    color: #828271;
+    font-size: 1.2em;
+}
+.img {
+    border: 10px solid #c3c3ae;
+}
+
+/*Rodapé da página - comum a todas*/
+#rodape {
+    text-align: center;
+    background: #c5c5b2;
+    padding: 1px;
+}
+.centralizar {
+    text-align: center;
+}
